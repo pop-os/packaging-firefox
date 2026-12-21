@@ -1,3 +1,10 @@
+firefox (1:162.0.2) jammy; urgency=medium
+
+  * https://www.mozilla.org/en-US/firefox/162.0.2/releasenotes/
+  * https://hg-edge.mozilla.org/releases/mozilla-release/log/b9752a64d66f3a56ba7c6ae2811da23650f41a50
+
+ -- Levi Portenier <levi@system76.com>  Mon, 21 Dec 2026 08:54:50 -0700
+
 firefox (1:162.0.1) jammy; urgency=medium
 
   * https://www.mozilla.org/en-US/firefox/162.0.1/releasenotes/
